@@ -1,0 +1,241 @@
+{
+  "projectType": "framework",
+  "projectName": "Next.js",
+  "projectDescription": "A React framework for building full-stack web applications with hybrid rendering, file-based routing, and built-in optimizations.",
+  "theme": "palm",
+  "primaryColor": "#7c7c7c",
+  "lightColor": "#070707",
+  "darkColor": "#c4c4c4",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "App Router",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "app/getting-started/introduction",
+              "app/getting-started/installation",
+              "app/getting-started/project-structure",
+              "app/getting-started/layouts-and-pages",
+              "app/getting-started/linking-and-navigating",
+              "app/getting-started/server-and-client-components",
+              "app/getting-started/fetching-data",
+              "app/getting-started/mutating-data",
+              "app/getting-started/caching",
+              "app/getting-started/revalidating",
+              "app/getting-started/error-handling",
+              "app/getting-started/css",
+              "app/getting-started/images",
+              "app/getting-started/fonts",
+              "app/getting-started/metadata",
+              "app/getting-started/route-handlers",
+              "app/getting-started/deploying",
+              "app/getting-started/upgrading"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "app/guides/authentication",
+              "app/guides/forms",
+              "app/guides/data-security",
+              "app/guides/environment-variables",
+              "app/guides/internationalization",
+              "app/guides/redirecting",
+              "app/guides/lazy-loading",
+              "app/guides/streaming",
+              "app/guides/incremental-static-regeneration",
+              "app/guides/static-exports",
+              "app/guides/self-hosting",
+              "app/guides/testing",
+              "app/guides/debugging",
+              "app/guides/analytics",
+              "app/guides/scripts",
+              "app/guides/third-party-libraries",
+              "app/guides/open-telemetry",
+              "app/guides/instrumentation",
+              "app/guides/production-checklist",
+              "app/guides/mdx",
+              "app/guides/tailwind-css",
+              "app/guides/sass",
+              "app/guides/css-in-js",
+              "app/guides/draft-mode",
+              "app/guides/multi-zones",
+              "app/guides/progressive-web-apps",
+              "app/guides/single-page-applications",
+              "app/guides/videos",
+              "app/guides/memory-usage",
+              "app/guides/upgrading/version-15",
+              "app/guides/upgrading/version-14",
+              "app/guides/upgrading/app-router-migration",
+              "app/guides/migrating/from-create-react-app",
+              "app/guides/migrating/from-vite"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "app/api-reference/overview",
+              "app/api-reference/directives/use-cache",
+              "app/api-reference/directives/use-client",
+              "app/api-reference/directives/use-server",
+              "app/api-reference/components/image",
+              "app/api-reference/components/link",
+              "app/api-reference/components/script",
+              "app/api-reference/components/font",
+              "app/api-reference/components/form",
+              "app/api-reference/file-conventions/layout",
+              "app/api-reference/file-conventions/page",
+              "app/api-reference/file-conventions/route",
+              "app/api-reference/file-conventions/loading",
+              "app/api-reference/file-conventions/error",
+              "app/api-reference/file-conventions/not-found",
+              "app/api-reference/file-conventions/template",
+              "app/api-reference/file-conventions/default",
+              "app/api-reference/file-conventions/dynamic-routes",
+              "app/api-reference/file-conventions/route-groups",
+              "app/api-reference/file-conventions/parallel-routes",
+              "app/api-reference/file-conventions/intercepting-routes",
+              "app/api-reference/file-conventions/metadata",
+              "app/api-reference/file-conventions/instrumentation",
+              "app/api-reference/functions/cookies",
+              "app/api-reference/functions/headers",
+              "app/api-reference/functions/redirect",
+              "app/api-reference/functions/notFound",
+              "app/api-reference/functions/useRouter",
+              "app/api-reference/functions/usePathname",
+              "app/api-reference/functions/useParams",
+              "app/api-reference/functions/useSearchParams",
+              "app/api-reference/functions/generateStaticParams",
+              "app/api-reference/functions/generateMetadata",
+              "app/api-reference/functions/revalidatePath",
+              "app/api-reference/functions/revalidateTag",
+              "app/api-reference/functions/cacheTag",
+              "app/api-reference/functions/cacheLife",
+              "app/api-reference/functions/after",
+              "app/api-reference/functions/fetch",
+              "app/api-reference/functions/imageResponse",
+              "app/api-reference/functions/nextRequest",
+              "app/api-reference/functions/nextResponse",
+              "app/api-reference/functions/userAgent",
+              "app/api-reference/config/next-config-js",
+              "app/api-reference/config/typescript",
+              "app/api-reference/config/eslint",
+              "app/api-reference/cli/create-next-app",
+              "app/api-reference/cli/next",
+              "app/api-reference/turbopack",
+              "app/api-reference/edge-runtime"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Pages Router",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "pages/getting-started/introduction",
+              "pages/getting-started/installation",
+              "pages/getting-started/project-structure"
+            ]
+          },
+          {
+            "group": "Building Your Application",
+            "pages": [
+              "pages/building/routing",
+              "pages/building/rendering",
+              "pages/building/data-fetching",
+              "pages/building/configuring"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "pages/api-reference/overview",
+              "pages/api-reference/components/image",
+              "pages/api-reference/components/link",
+              "pages/api-reference/components/script",
+              "pages/api-reference/components/font",
+              "pages/api-reference/file-conventions/pages",
+              "pages/api-reference/file-conventions/app",
+              "pages/api-reference/file-conventions/document",
+              "pages/api-reference/functions/getStaticProps",
+              "pages/api-reference/functions/getStaticPaths",
+              "pages/api-reference/functions/getServerSideProps",
+              "pages/api-reference/functions/useRouter",
+              "pages/api-reference/functions/nextRequest",
+              "pages/api-reference/functions/nextResponse",
+              "pages/api-reference/config/next-config-js",
+              "pages/api-reference/cli/create-next-app",
+              "pages/api-reference/cli/next",
+              "pages/api-reference/edge-runtime",
+              "pages/api-reference/turbopack"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Architecture",
+        "groups": [
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/nextjs-compiler",
+              "architecture/turbopack",
+              "architecture/fast-refresh",
+              "architecture/supported-browsers",
+              "architecture/accessibility"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Community",
+        "groups": [
+          {
+            "group": "Community",
+            "pages": [
+              "community/overview",
+              "community/contribution-guide",
+              "community/rspack"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "App Router with React Server Components and streaming",
+    "Pages Router for traditional SSR and SSG",
+    "Turbopack — Rust-based bundler for fast builds",
+    "Built-in image, font, and script optimization",
+    "File-based routing with dynamic segments",
+    "Incremental Static Regeneration (ISR)",
+    "Middleware and Edge Runtime support",
+    "Built-in TypeScript, ESLint, and Tailwind CSS support",
+    "create-next-app scaffold CLI",
+    "Server Actions for form and data mutation"
+  ],
+  "publicApiSurface": [
+    "next/image — <Image> component",
+    "next/link — <Link> component",
+    "next/script — <Script> component",
+    "next/font — Font optimization API",
+    "next/navigation — useRouter, usePathname, useParams, useSearchParams, redirect, notFound",
+    "next/headers — cookies(), headers()",
+    "next/cache — revalidatePath(), revalidateTag(), cacheTag(), cacheLife()",
+    "next/server — NextRequest, NextResponse, userAgent()",
+    "next/og — ImageResponse",
+    "use cache — caching directive",
+    "use client — client component directive",
+    "use server — server action directive",
+    "generateStaticParams()",
+    "generateMetadata()",
+    "next.config.js — configuration file",
+    "create-next-app — project scaffolding CLI",
+    "next dev / build / start / lint — CLI commands"
+  ]
+}
